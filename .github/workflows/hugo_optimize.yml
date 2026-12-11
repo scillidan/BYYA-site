@@ -84,7 +84,7 @@ jobs:
       - name: Install pkgs for hugo-picture-optimization
         run: |
           sudo apt-get update
-          sudo apt-get install -y libimage-exiftool-perl jpegoptim optipng imagemagick coreutils
+          sudo apt-get install -y libimage-exiftool-perl jpegoptim optipng coreutils
 
       - name: Make hugo_optimized.sh executeable
         run: sudo chmod +x ./hugo_optimized.sh
